@@ -6,9 +6,12 @@
 > 👥 **Team Name:** TeamXdesign  
 > 👑 **Team Lead (TL):** Dharmender Chauhan  
 > 🤝 **Team Member:** Rishita Sorout  
+> 
+> 🚀 **Live Demo Link:** [flowzint-smartcare.vercel.app](https://flowzint-smartcare.vercel.app/)
 
 ---
 
+[![Live Link](https://img.shields.io/badge/Live_Demo-Active-success?logo=vercel&style=flat-square)](https://flowzint-smartcare.vercel.app/)
 [![Next.js](https://img.shields.io/badge/Next.js-15-black?logo=next.js&style=flat-square)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?logo=typescript&style=flat-square)](https://www.typescriptlang.org/)
 [![Vercel AI SDK](https://img.shields.io/badge/Vercel_AI_SDK-3-violet?style=flat-square)](https://sdk.vercel.ai/docs)
