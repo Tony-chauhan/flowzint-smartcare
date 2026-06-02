@@ -2,7 +2,10 @@
 
 > **An Autonomous Multi-Agent Customer Support and Systems Infrastructure Simulator**  
 > *FlowZint AI Hackathon 2026 Submission*  
-> **Developed by: Dharmender Chauhan**
+> 
+> 👥 **Team Name:** TeamXdesign  
+> 👑 **Team Lead (TL):** Dharmender Chauhan  
+> 🤝 **Team Member:** Rishita Sorout  
 
 ---
 
@@ -107,4 +110,4 @@ Distributed under the MIT License. See [LICENSE](LICENSE) for more details.
 
 ***
 
-*Developed with ❤️ by **Dharmender Chauhan** for the FlowZint AI Hackathon 2026.*
+*Developed with ❤️ by **TeamXdesign** (**Dharmender Chauhan** & **Rishita Sorout**) for the FlowZint AI Hackathon 2026.*
